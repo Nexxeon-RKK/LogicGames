@@ -1,0 +1,9 @@
+{
+  "MoveInDirection": 0,
+  "MoveToObject": 1,
+  "MoveFromObject": 2,
+  "FindObject": 3,
+  "ChaseObject": 4,
+  "AttackObject": 5,
+  "Run": 6
+}
